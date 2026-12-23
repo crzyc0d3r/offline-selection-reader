@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.wav
+*.json
+*.gguf
+*.mlmodelc/
+models/
+data/
+.cache/
+.DS_Store
