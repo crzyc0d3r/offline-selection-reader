@@ -5,17 +5,7 @@ from a macOS Quick Action, a Windows text control or a pipe. It never reads the
 clipboard. Use [NeuTTS Mini 1](https://github.com/neuphonic/neutts) for streaming
 speech and optional word timings, or try an installed desktop voice right away.
 
-```mermaid
-flowchart LR
-    A[Mac Quick Action or stdin] --> C[Plain text]
-    B[Windows selection] --> C
-    C --> D[Short phrases]
-    D --> E[Local Mini 1 CPU model]
-    C --> F[Installed desktop voice]
-    E --> G[Speakers or WAV]
-    F --> G
-    E -. optional .-> H[Word timings JSON]
-```
+![Selected text goes to Mini 1 or the system voice for playback or WAV export. Only Mini 1 can save word timings with a WAV.](docs/architecture.svg)
 
 ## First listen
 
