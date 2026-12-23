@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 834" width="960" height="834" role="img" aria-labelledby="title description" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Two ways to read selected text aloud</title>
+  <desc id="description">A macOS Quick Action, a Windows selection or a UTF-8 pipe supplies text. NeuTTS Mini 1 splits it into phrases and streams audio on the CPU. The system path uses an installed voice. Either plays audio or saves a WAV. Only the Mini 1 WAV path can also save word timings.</desc>
+  <rect x="1" y="1" width="958" height="832" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <rect x="299" y="25" width="362" height="60" rx="30" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <rect x="336" y="42" width="41" height="27" rx="4" fill="#acd4e0" stroke="none" stroke-width="1.6"/>
+  <path d="M337 38v35m40 -34v33M344 50h25m-25 9h18" stroke="#177a76" stroke-width="3" fill="none"/>
+  <circle cx="337" cy="73" r="3.6" fill="#177a76" stroke="none" stroke-width="2.5"/>
+  <circle cx="377" cy="39" r="3.6" fill="#177a76" stroke="none" stroke-width="2.5"/>
+  <text x="512" y="63" font-size="26" font-weight="700" text-anchor="middle" fill="#10213a">Selected text</text>
+  <text x="480" y="121" font-size="21" font-weight="400" text-anchor="middle" fill="#c0cfe2">macOS Quick Action   ·   Windows selection   ·   UTF-8 pipe</text>
+  <path d="M436 140 V159 Q436 171 422 171 H259 Q245 171 245 183 V192" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(245 202)"/>
+  <path d="M524 140 V159 Q524 171 538 171 H701 Q715 171 715 183 V192" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(715 202)"/>
+  <text x="245" y="239" font-size="30" font-weight="700" text-anchor="middle" fill="#57e0cb">NeuTTS Mini 1</text>
+  <text x="715" y="239" font-size="30" font-weight="700" text-anchor="middle" fill="#8eb5ff">Desktop voice</text>
+  <text x="245" y="273" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Split long text into short phrases.</text>
+  <text x="715" y="273" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Send the text to an installed voice.</text>
+  <rect x="88" y="302" width="92" height="27" rx="7" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <path d="M98 315h18" stroke="#57e0cb" stroke-width="4" fill="none"/>
+  <path d="M122 315h47" stroke="#57e0cb" stroke-width="4" fill="none"/>
+  <rect x="191" y="302" width="124" height="27" rx="7" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <path d="M201 315h18" stroke="#57e0cb" stroke-width="4" fill="none"/>
+  <path d="M225 315h79" stroke="#57e0cb" stroke-width="4" fill="none"/>
+  <rect x="326" y="302" width="73" height="27" rx="7" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <path d="M336 315h18" stroke="#57e0cb" stroke-width="4" fill="none"/>
+  <path d="M360 315h28" stroke="#57e0cb" stroke-width="4" fill="none"/>
+  <path d="M105 366v12" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M119 358v28" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M133 350v44" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M147 360v24" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M161 353v38" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M175 364v16" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M189 369v6" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M203 361v22" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M217 346v52" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M231 354v36" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M245 363v18" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M259 351v42" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M273 341v62" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M287 354v36" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M301 365v14" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M315 368v8" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M329 364v16" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M343 355v34" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M357 349v46" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M371 359v26" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M385 365v14" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <rect x="548" y="297" width="333" height="46" rx="12" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="567" y="327" font-size="19" font-weight="600" text-anchor="start" fill="#c0cfe2">macOS</text>
+  <text x="763" y="327" font-size="20" font-weight="700" text-anchor="middle" fill="#8eb5ff">say</text>
+  <rect x="548" y="354" width="333" height="46" rx="12" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="567" y="384" font-size="19" font-weight="600" text-anchor="start" fill="#c0cfe2">Windows</text>
+  <text x="775" y="384" font-size="19" font-weight="700" text-anchor="middle" fill="#8eb5ff">System.Speech</text>
+  <rect x="54" y="429" width="382" height="82" rx="15" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <text x="245" y="462" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Mini 1 on CPU</text>
+  <text x="245" y="490" font-size="19" font-weight="400" text-anchor="middle" fill="#c0cfe2">Stream short phrases with --models.</text>
+  <rect x="524" y="429" width="382" height="82" rx="15" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="715" y="462" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">System speech</text>
+  <text x="715" y="490" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Use the --system option.</text>
+  <path d="M245 511 V528 Q245 542 260 542 H395 Q410 542 410 556 V564" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(410 574)"/>
+  <path d="M715 511 V528 Q715 542 700 542 H565 Q550 542 550 556 V564" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(550 574)"/>
+  <rect x="271" y="578" width="418" height="56" rx="28" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="480" y="614" font-size="24" font-weight="700" text-anchor="middle" fill="#10213a">Choose one audio output</text>
+  <path d="M436 634 V649 Q436 661 422 661 H259 Q245 661 245 673 V679" stroke="#c0cfe2" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#c0cfe2" transform="translate(245 689)"/>
+  <path d="M524 634 V649 Q524 661 538 661 H701 Q715 661 715 673 V679" stroke="#c0cfe2" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#c0cfe2" transform="translate(715 689)"/>
+  <path d="M117 723h13l18 -14v47l-18 -14h-13z" stroke="#57e0cb" stroke-width="2.2" fill="#103633"/>
+  <path d="M159 722q10 10 0 21M168 713q19 20 0 39" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <text x="287" y="741" font-size="27" font-weight="700" text-anchor="middle" fill="#f1f5fc">Play aloud</text>
+  <text x="245" y="786" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Listen without saving a file.</text>
+  <path d="M575 708h26l12 12v35h-38z M601 708v13h12" stroke="#8eb5ff" stroke-width="2.5" fill="#192e4e"/>
+  <path d="M584 737v3m6 -11v16m6 -13v10m6 -7v4" stroke="#8eb5ff" stroke-width="2.4" fill="none"/>
+  <text x="746" y="741" font-size="25" font-weight="700" text-anchor="middle" fill="#f1f5fc">Save with --wav</text>
+  <path d="M715 755V773" stroke="#ffad79" stroke-width="3" fill="none" stroke-dasharray="8 8"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#ffad79" transform="translate(715 783)"/>
+  <text x="715" y="809" font-size="19" font-weight="600" text-anchor="middle" fill="#ffad79">Mini 1 can add word timings in JSON.</text>
+</svg>
